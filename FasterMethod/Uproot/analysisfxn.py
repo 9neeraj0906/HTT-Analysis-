@@ -378,10 +378,11 @@ def Analysis_up(filePath, hist_name="hMvis", is_mc=False,
     tau = ak.JaggedArray.zip(
         pt=br["Tau_pt"][tau_base],
         eta=br["Tau_eta"][tau_base],
-        #phi=br["Tau_phi"][tau_base],
+        phi=br["Tau_phi"][tau_base],
         charge=br["Tau_charge"][tau_base],
-        djet=br["Tau_rawDeepTau2017v2p1VSjet"][tau_base]
-        # iMPLEMENT ALL THE DEFINED VARIAABLES IN TAU_BASE SPECIALLLY ANTI ELECTRON AND ANTI MUON. CHECK THE CHARGE AAND PHI
+        djet=br["Tau_rawDeepTau2017v2p1VSjet"][tau_base],
+        anti_e=br["Tau_idDeepTau2017v2p1VSe"][tau_base],
+        anti_mu=br["Tau_idDeepTau2017v2p1VSmu"][tau_base]
     )
 
     # ========================================================
