@@ -1,45 +1,539 @@
-Computing total genEventSumw across all background files...
+Computing total genEventSumw across 41 DY files...
 Total genEventSumw: 1220934627963.072
-[1/41] /data/bmc/0082C29D-E74C-024A-BE9B-97B29EE7A4A2.root done in 118.9s
-[2/41] /data/bmc/0718C107-8960-6B44-B96A-C60D53D52A95.root done in 125.9s
-[3/41] /data/bmc/0A995C8D-0ACC-7E45-8C7A-16AC51398938.root done in 73.3s
-[4/41] /data/bmc/18C499E2-9229-DC45-A68F-6A40600A5C8E.root done in 89.1s
-[5/41] /data/bmc/18DA8B20-842D-0741-BAFB-1A1C7C522921.root done in 53.8s
-[6/41] /data/bmc/196F07F8-8EC2-6A48-9036-8B7804B71A1F.root done in 63.2s
-[7/41] /data/bmc/1D85E077-414B-0349-A901-CD6B3B3C349D.root done in 95.0s
-[8/41] /data/bmc/226E10F4-29BC-CF45-B8BF-31B13B4EC1CE.root done in 99.9s
-[9/41] /data/bmc/4046329B-AF7C-6142-9B76-7EE37FB93DCD.root done in 84.8s
-[10/41] /data/bmc/440A3E55-6EE5-3642-B16C-F7FC5FAB5081.root done in 76.9s
-[11/41] /data/bmc/4578E947-084C-C946-9B8D-1B45A126DCED.root done in 61.3s
-[12/41] /data/bmc/4BD16DC1-5991-6549-9B08-17B67F92A986.root done in 96.5s
-[13/41] /data/bmc/500A8824-5BD4-5741-AECD-FE1A7FD0098D.root done in 85.2s
-[14/41] /data/bmc/52DA0012-7ABA-F94A-A7D3-2FC06E9DF43B.root done in 84.3s
-[15/41] /data/bmc/5544E66D-B271-1649-A85B-C08F01375C57.root done in 96.2s
-[16/41] /data/bmc/61CD4A4E-536B-3746-ACCB-6B573EB82118.root done in 94.3s
-[17/41] /data/bmc/69C45E78-12E9-3D41-B5EF-DAF915460237.root done in 75.7s
-[18/41] /data/bmc/6C3CD8A5-A288-724E-BF9F-BAAC46A4C139.root done in 27.8s
-[19/41] /data/bmc/6D7ABB90-DD75-964F-A5CD-14D1B21FAB36.root done in 94.7s
-[20/41] /data/bmc/7169FB77-0571-7641-B0D4-B4270ABF7B39.root done in 98.1s
-[21/41] /data/bmc/74356482-D5C8-D546-85D3-416B9012D25D.root done in 73.1s
-[22/41] /data/bmc/7AAA7AAD-2378-E547-B014-759BBEAA4C42.root done in 98.8s
-[23/41] /data/bmc/9400079E-20CF-1449-BB3C-A7FCDE90F9BF.root done in 96.9s
-[24/41] /data/bmc/94C0AF7B-6727-F246-8E57-384384DADE87.root done in 98.9s
-[25/41] /data/bmc/969B7293-8E74-2A40-8D14-B33204BD6401.root done in 93.4s
-[26/41] /data/bmc/9D579D34-7A90-DF4E-BD6B-A0E9565CF455.root done in 96.1s
-[27/41] /data/bmc/9EDE17FC-CAB6-A146-9714-F1C496F1CBE2.root done in 96.0s
-[28/41] /data/bmc/A17A523B-378F-9A4F-89D6-71C80D612F4E.root done in 95.0s
-[29/41] /data/bmc/A2058F3B-C2A2-4E43-B963-6C5A4DC8084B.root done in 60.7s
-[30/41] /data/bmc/A20C5B1A-2CFF-7B42-82A4-06347D0856A7.root done in 96.3s
-[31/41] /data/bmc/AE5A627E-C8D7-974F-9698-C136D2BFFF1D.root done in 96.0s
-[32/41] /data/bmc/AF650968-C8A8-9043-9BBB-F83AE7726FEE.root done in 100.6s
-[33/41] /data/bmc/C3A045B1-F50D-C540-8AD5-2F32956D4AA1.root done in 94.6s
-[34/41] /data/bmc/D05EF786-4706-D045-A152-4A81F06EDB04.root done in 93.7s
-[35/41] /data/bmc/D20B2931-4C27-FF4E-B640-3404DFD65150.root done in 96.6s
-[36/41] /data/bmc/D6094FF2-1AAE-784B-9991-AA8441B9FB45.root done in 96.9s
-[37/41] /data/bmc/E0984EEB-ED4B-B84C-BDB7-845E8A2AB85C.root done in 96.0s
-[38/41] /data/bmc/E215B4B9-11EA-D84F-A6D7-9FE57515B2CE.root done in 98.2s
-[39/41] /data/bmc/E82ACE74-60DA-DC41-A2B0-EF750C4AB5E5.root done in 61.8s
-[40/41] /data/bmc/E94099CB-E3C8-EB43-B182-4EA89C7C5411.root done in 80.3s
-[41/41] /data/bmc/ED08B6D8-2823-D24D-B1BA-1141EA893E7B.root done in 55.2s
+Total events: 1933726
+After MET filters: 1933021
+After PV requirement: 1933021
+After b-jet veto: 1852735
+After extra-electron veto: 1750319
+After extra-muon veto: 1483749
+mu19_matched >=1:     16276
+tau_trig_matched >=1: 3907
+valid pairs >=1:      1238
+Stage 1 selected events: 1238
+Sum of weights: 917.04
+  genuine tau_h: 865.11   other: 32.94
+[1/41] /data/bmc/0082C29D-E74C-024A-BE9B-97B29EE7A4A2.root done in 56.5s
+Total events: 1931733
+After MET filters: 1931023
+After PV requirement: 1931023
+After b-jet veto: 1850763
+After extra-electron veto: 1748928
+After extra-muon veto: 1483205
+mu19_matched >=1:     16467
+tau_trig_matched >=1: 4051
+valid pairs >=1:      1294
+Stage 1 selected events: 1294
+Sum of weights: 950.70
+  genuine tau_h: 898.35   other: 39.18
+[2/41] /data/bmc/0718C107-8960-6B44-B96A-C60D53D52A95.root done in 61.0s
+Total events: 1426230
+After MET filters: 1425684
+After PV requirement: 1425684
+After b-jet veto: 1366709
+After extra-electron veto: 1291786
+After extra-muon veto: 1094908
+mu19_matched >=1:     12172
+tau_trig_matched >=1: 2880
+valid pairs >=1:      930
+Stage 1 selected events: 930
+Sum of weights: 696.64
+  genuine tau_h: 636.89   other: 45.93
+[3/41] /data/bmc/0A995C8D-0ACC-7E45-8C7A-16AC51398938.root done in 43.9s
+Total events: 1764230
+After MET filters: 1763548
+After PV requirement: 1763548
+After b-jet veto: 1690651
+After extra-electron veto: 1597603
+After extra-muon veto: 1353871
+mu19_matched >=1:     14827
+tau_trig_matched >=1: 3713
+valid pairs >=1:      1124
+Stage 1 selected events: 1124
+Sum of weights: 847.00
+  genuine tau_h: 803.87   other: 29.39
+[4/41] /data/bmc/18C499E2-9229-DC45-A68F-6A40600A5C8E.root done in 56.3s
+Total events: 1092797
+After MET filters: 1092384
+After PV requirement: 1092384
+After b-jet veto: 1047375
+After extra-electron veto: 989317
+After extra-muon veto: 838488
+mu19_matched >=1:     9168
+tau_trig_matched >=1: 2200
+valid pairs >=1:      695
+Stage 1 selected events: 695
+Sum of weights: 578.13
+  genuine tau_h: 541.19   other: 30.70
+[5/41] /data/bmc/18DA8B20-842D-0741-BAFB-1A1C7C522921.root done in 34.3s
+Total events: 1259498
+After MET filters: 1259054
+After PV requirement: 1259054
+After b-jet veto: 1207330
+After extra-electron veto: 1140912
+After extra-muon veto: 966787
+mu19_matched >=1:     10705
+tau_trig_matched >=1: 2528
+valid pairs >=1:      822
+Stage 1 selected events: 822
+Sum of weights: 602.67
+  genuine tau_h: 575.05   other: 22.00
+[6/41] /data/bmc/196F07F8-8EC2-6A48-9036-8B7804B71A1F.root done in 40.2s
+Total events: 1911873
+After MET filters: 1911241
+After PV requirement: 1911241
+After b-jet veto: 1832165
+After extra-electron veto: 1731010
+After extra-muon veto: 1467451
+mu19_matched >=1:     16033
+tau_trig_matched >=1: 3938
+valid pairs >=1:      1291
+Stage 1 selected events: 1291
+Sum of weights: 926.23
+  genuine tau_h: 877.89   other: 29.86
+[7/41] /data/bmc/1D85E077-414B-0349-A901-CD6B3B3C349D.root done in 61.4s
+Total events: 1933474
+After MET filters: 1932828
+After PV requirement: 1932828
+After b-jet veto: 1853132
+After extra-electron veto: 1751375
+After extra-muon veto: 1484848
+mu19_matched >=1:     16164
+tau_trig_matched >=1: 4018
+valid pairs >=1:      1288
+Stage 1 selected events: 1288
+Sum of weights: 958.99
+  genuine tau_h: 904.63   other: 44.86
+[8/41] /data/bmc/226E10F4-29BC-CF45-B8BF-31B13B4EC1CE.root done in 60.0s
+Total events: 1756393
+After MET filters: 1755797
+After PV requirement: 1755797
+After b-jet veto: 1683586
+After extra-electron veto: 1591222
+After extra-muon veto: 1348363
+mu19_matched >=1:     15114
+tau_trig_matched >=1: 3736
+valid pairs >=1:      1138
+Stage 1 selected events: 1138
+Sum of weights: 859.88
+  genuine tau_h: 804.55   other: 42.18
+[9/41] /data/bmc/4046329B-AF7C-6142-9B76-7EE37FB93DCD.root done in 56.0s
+Total events: 1591594
+After MET filters: 1590991
+After PV requirement: 1590991
+After b-jet veto: 1525336
+After extra-electron veto: 1441941
+After extra-muon veto: 1222043
+mu19_matched >=1:     13344
+tau_trig_matched >=1: 3256
+valid pairs >=1:      1024
+Stage 1 selected events: 1024
+Sum of weights: 800.71
+  genuine tau_h: 742.91   other: 42.39
+[10/41] /data/bmc/440A3E55-6EE5-3642-B16C-F7FC5FAB5081.root done in 51.4s
+Total events: 1257601
+After MET filters: 1257130
+After PV requirement: 1257130
+After b-jet veto: 1205380
+After extra-electron veto: 1139339
+After extra-muon veto: 965789
+mu19_matched >=1:     10714
+tau_trig_matched >=1: 2595
+valid pairs >=1:      808
+Stage 1 selected events: 808
+Sum of weights: 595.35
+  genuine tau_h: 561.36   other: 25.64
+[11/41] /data/bmc/4578E947-084C-C946-9B8D-1B45A126DCED.root done in 40.7s
+Total events: 1931870
+After MET filters: 1931206
+After PV requirement: 1931206
+After b-jet veto: 1851171
+After extra-electron veto: 1748798
+After extra-muon veto: 1482317
+mu19_matched >=1:     16478
+tau_trig_matched >=1: 3820
+valid pairs >=1:      1273
+Stage 1 selected events: 1273
+Sum of weights: 974.18
+  genuine tau_h: 914.10   other: 50.46
+[12/41] /data/bmc/4BD16DC1-5991-6549-9B08-17B67F92A986.root done in 62.2s
+Total events: 1764202
+After MET filters: 1763551
+After PV requirement: 1763551
+After b-jet veto: 1690712
+After extra-electron veto: 1597864
+After extra-muon veto: 1354809
+mu19_matched >=1:     14821
+tau_trig_matched >=1: 3564
+valid pairs >=1:      1122
+Stage 1 selected events: 1122
+Sum of weights: 822.42
+  genuine tau_h: 778.44   other: 33.25
+[13/41] /data/bmc/500A8824-5BD4-5741-AECD-FE1A7FD0098D.root done in 56.3s
+Total events: 1680548
+After MET filters: 1679996
+After PV requirement: 1679996
+After b-jet veto: 1610734
+After extra-electron veto: 1522427
+After extra-muon veto: 1290168
+mu19_matched >=1:     14118
+tau_trig_matched >=1: 3423
+valid pairs >=1:      1101
+Stage 1 selected events: 1101
+Sum of weights: 881.77
+  genuine tau_h: 824.39   other: 50.61
+[14/41] /data/bmc/52DA0012-7ABA-F94A-A7D3-2FC06E9DF43B.root done in 53.7s
+Total events: 1934231
+After MET filters: 1933538
+After PV requirement: 1933538
+After b-jet veto: 1853496
+After extra-electron veto: 1751496
+After extra-muon veto: 1484754
+mu19_matched >=1:     16438
+tau_trig_matched >=1: 4052
+valid pairs >=1:      1270
+Stage 1 selected events: 1270
+Sum of weights: 999.65
+  genuine tau_h: 937.66   other: 49.95
+[15/41] /data/bmc/5544E66D-B271-1649-A85B-C08F01375C57.root done in 62.6s
+Total events: 1932063
+After MET filters: 1931324
+After PV requirement: 1931324
+After b-jet veto: 1851689
+After extra-electron veto: 1749605
+After extra-muon veto: 1482619
+mu19_matched >=1:     16483
+tau_trig_matched >=1: 3969
+valid pairs >=1:      1297
+Stage 1 selected events: 1297
+Sum of weights: 972.49
+  genuine tau_h: 921.31   other: 37.97
+[16/41] /data/bmc/61CD4A4E-536B-3746-ACCB-6B573EB82118.root done in 61.7s
+Total events: 1513311
+After MET filters: 1512733
+After PV requirement: 1512733
+After b-jet veto: 1449904
+After extra-electron veto: 1370164
+After extra-muon veto: 1161227
+mu19_matched >=1:     12755
+tau_trig_matched >=1: 2987
+valid pairs >=1:      955
+Stage 1 selected events: 955
+Sum of weights: 731.47
+  genuine tau_h: 683.02   other: 42.39
+[17/41] /data/bmc/69C45E78-12E9-3D41-B5EF-DAF915460237.root done in 49.2s
+Total events: 587515
+After MET filters: 587299
+After PV requirement: 587299
+After b-jet veto: 562835
+After extra-electron veto: 531758
+After extra-muon veto: 451082
+mu19_matched >=1:     5008
+tau_trig_matched >=1: 1243
+valid pairs >=1:      387
+Stage 1 selected events: 387
+Sum of weights: 310.67
+  genuine tau_h: 294.20   other: 8.37
+[18/41] /data/bmc/6C3CD8A5-A288-724E-BF9F-BAAC46A4C139.root done in 19.2s
+Total events: 1931176
+After MET filters: 1930475
+After PV requirement: 1930475
+After b-jet veto: 1850855
+After extra-electron veto: 1748486
+After extra-muon veto: 1482399
+mu19_matched >=1:     16273
+tau_trig_matched >=1: 3894
+valid pairs >=1:      1241
+Stage 1 selected events: 1241
+Sum of weights: 924.37
+  genuine tau_h: 878.25   other: 38.08
+[19/41] /data/bmc/6D7ABB90-DD75-964F-A5CD-14D1B21FAB36.root done in 62.0s
+Total events: 1935368
+After MET filters: 1934680
+After PV requirement: 1934680
+After b-jet veto: 1854645
+After extra-electron veto: 1753051
+After extra-muon veto: 1485917
+mu19_matched >=1:     16333
+tau_trig_matched >=1: 3898
+valid pairs >=1:      1216
+Stage 1 selected events: 1216
+Sum of weights: 939.67
+  genuine tau_h: 890.15   other: 36.16
+[20/41] /data/bmc/7169FB77-0571-7641-B0D4-B4270ABF7B39.root done in 61.2s
+Total events: 1545377
+After MET filters: 1544810
+After PV requirement: 1544810
+After b-jet veto: 1481405
+After extra-electron veto: 1400010
+After extra-muon veto: 1186845
+mu19_matched >=1:     12931
+tau_trig_matched >=1: 3174
+valid pairs >=1:      989
+Stage 1 selected events: 989
+Sum of weights: 811.76
+  genuine tau_h: 764.19   other: 39.88
+[21/41] /data/bmc/74356482-D5C8-D546-85D3-416B9012D25D.root done in 48.8s
+Total events: 1933051
+After MET filters: 1932381
+After PV requirement: 1932381
+After b-jet veto: 1852834
+After extra-electron veto: 1751038
+After extra-muon veto: 1484094
+mu19_matched >=1:     16485
+tau_trig_matched >=1: 4020
+valid pairs >=1:      1264
+Stage 1 selected events: 1264
+Sum of weights: 971.30
+  genuine tau_h: 899.02   other: 61.91
+[22/41] /data/bmc/7AAA7AAD-2378-E547-B014-759BBEAA4C42.root done in 61.2s
+Total events: 1934356
+After MET filters: 1933670
+After PV requirement: 1933670
+After b-jet veto: 1853622
+After extra-electron veto: 1751335
+After extra-muon veto: 1484151
+mu19_matched >=1:     16441
+tau_trig_matched >=1: 4083
+valid pairs >=1:      1266
+Stage 1 selected events: 1266
+Sum of weights: 984.84
+  genuine tau_h: 922.03   other: 49.86
+[23/41] /data/bmc/9400079E-20CF-1449-BB3C-A7FCDE90F9BF.root done in 61.4s
+Total events: 1934398
+After MET filters: 1933654
+After PV requirement: 1933654
+After b-jet veto: 1854008
+After extra-electron veto: 1751427
+After extra-muon veto: 1483871
+mu19_matched >=1:     16365
+tau_trig_matched >=1: 3947
+valid pairs >=1:      1263
+Stage 1 selected events: 1263
+Sum of weights: 979.04
+  genuine tau_h: 928.61   other: 46.19
+[24/41] /data/bmc/94C0AF7B-6727-F246-8E57-384384DADE87.root done in 61.1s
+Total events: 1926132
+After MET filters: 1925422
+After PV requirement: 1925422
+After b-jet veto: 1845677
+After extra-electron veto: 1744000
+After extra-muon veto: 1478157
+mu19_matched >=1:     16338
+tau_trig_matched >=1: 3897
+valid pairs >=1:      1167
+Stage 1 selected events: 1167
+Sum of weights: 879.50
+  genuine tau_h: 823.89   other: 51.43
+[25/41] /data/bmc/969B7293-8E74-2A40-8D14-B33204BD6401.root done in 58.3s
+Total events: 1933620
+After MET filters: 1932919
+After PV requirement: 1932919
+After b-jet veto: 1853050
+After extra-electron veto: 1750938
+After extra-muon veto: 1484005
+mu19_matched >=1:     16273
+tau_trig_matched >=1: 3904
+valid pairs >=1:      1294
+Stage 1 selected events: 1294
+Sum of weights: 985.48
+  genuine tau_h: 937.62   other: 33.38
+[26/41] /data/bmc/9D579D34-7A90-DF4E-BD6B-A0E9565CF455.root done in 60.6s
+Total events: 1932726
+After MET filters: 1932038
+After PV requirement: 1932038
+After b-jet veto: 1851911
+After extra-electron veto: 1750196
+After extra-muon veto: 1483392
+mu19_matched >=1:     16521
+tau_trig_matched >=1: 4035
+valid pairs >=1:      1294
+Stage 1 selected events: 1294
+Sum of weights: 1000.07
+  genuine tau_h: 938.41   other: 49.04
+[27/41] /data/bmc/9EDE17FC-CAB6-A146-9714-F1C496F1CBE2.root done in 59.6s
+Total events: 1933518
+After MET filters: 1932819
+After PV requirement: 1932819
+After b-jet veto: 1852944
+After extra-electron veto: 1751016
+After extra-muon veto: 1483820
+mu19_matched >=1:     16437
+tau_trig_matched >=1: 3918
+valid pairs >=1:      1228
+Stage 1 selected events: 1228
+Sum of weights: 956.60
+  genuine tau_h: 888.61   other: 54.97
+[28/41] /data/bmc/A17A523B-378F-9A4F-89D6-71C80D612F4E.root done in 58.8s
+Total events: 1176846
+After MET filters: 1176404
+After PV requirement: 1176404
+After b-jet veto: 1127915
+After extra-electron veto: 1065502
+After extra-muon veto: 902961
+mu19_matched >=1:     10181
+tau_trig_matched >=1: 2462
+valid pairs >=1:      775
+Stage 1 selected events: 775
+Sum of weights: 616.75
+  genuine tau_h: 584.68   other: 27.03
+[29/41] /data/bmc/A2058F3B-C2A2-4E43-B963-6C5A4DC8084B.root done in 37.2s
+Total events: 1935148
+After MET filters: 1934442
+After PV requirement: 1934442
+After b-jet veto: 1854628
+After extra-electron veto: 1752844
+After extra-muon veto: 1485697
+mu19_matched >=1:     16398
+tau_trig_matched >=1: 4003
+valid pairs >=1:      1270
+Stage 1 selected events: 1270
+Sum of weights: 1032.08
+  genuine tau_h: 969.35   other: 49.23
+[30/41] /data/bmc/A20C5B1A-2CFF-7B42-82A4-06347D0856A7.root done in 59.0s
+Total events: 1933451
+After MET filters: 1932780
+After PV requirement: 1932780
+After b-jet veto: 1852997
+After extra-electron veto: 1751226
+After extra-muon veto: 1484873
+mu19_matched >=1:     16437
+tau_trig_matched >=1: 4017
+valid pairs >=1:      1329
+Stage 1 selected events: 1329
+Sum of weights: 1061.19
+  genuine tau_h: 994.24   other: 53.87
+[31/41] /data/bmc/AE5A627E-C8D7-974F-9698-C136D2BFFF1D.root done in 59.9s
+Total events: 1931021
+After MET filters: 1930302
+After PV requirement: 1930302
+After b-jet veto: 1850716
+After extra-electron veto: 1748663
+After extra-muon veto: 1482094
+mu19_matched >=1:     16478
+tau_trig_matched >=1: 4026
+valid pairs >=1:      1271
+Stage 1 selected events: 1271
+Sum of weights: 963.92
+  genuine tau_h: 915.67   other: 31.90
+[32/41] /data/bmc/AF650968-C8A8-9043-9BBB-F83AE7726FEE.root done in 60.6s
+Total events: 1934366
+After MET filters: 1933666
+After PV requirement: 1933666
+After b-jet veto: 1853969
+After extra-electron veto: 1752417
+After extra-muon veto: 1485620
+mu19_matched >=1:     16298
+tau_trig_matched >=1: 3955
+valid pairs >=1:      1241
+Stage 1 selected events: 1241
+Sum of weights: 949.53
+  genuine tau_h: 878.37   other: 43.31
+[33/41] /data/bmc/C3A045B1-F50D-C540-8AD5-2F32956D4AA1.root done in 58.8s
+Total events: 1931179
+After MET filters: 1930457
+After PV requirement: 1930457
+After b-jet veto: 1850734
+After extra-electron veto: 1748430
+After extra-muon veto: 1482179
+mu19_matched >=1:     16077
+tau_trig_matched >=1: 3949
+valid pairs >=1:      1258
+Stage 1 selected events: 1258
+Sum of weights: 947.88
+  genuine tau_h: 864.56   other: 70.10
+[34/41] /data/bmc/D05EF786-4706-D045-A152-4A81F06EDB04.root done in 59.6s
+Total events: 1933095
+After MET filters: 1932433
+After PV requirement: 1932433
+After b-jet veto: 1852633
+After extra-electron veto: 1750723
+After extra-muon veto: 1484062
+mu19_matched >=1:     16232
+tau_trig_matched >=1: 4031
+valid pairs >=1:      1336
+Stage 1 selected events: 1336
+Sum of weights: 945.65
+  genuine tau_h: 864.01   other: 75.23
+[35/41] /data/bmc/D20B2931-4C27-FF4E-B640-3404DFD65150.root done in 59.3s
+Total events: 1931106
+After MET filters: 1930457
+After PV requirement: 1930457
+After b-jet veto: 1851091
+After extra-electron veto: 1748748
+After extra-muon veto: 1481924
+mu19_matched >=1:     16324
+tau_trig_matched >=1: 3981
+valid pairs >=1:      1312
+Stage 1 selected events: 1312
+Sum of weights: 1010.45
+  genuine tau_h: 949.49   other: 53.09
+[36/41] /data/bmc/D6094FF2-1AAE-784B-9991-AA8441B9FB45.root done in 57.3s
+Total events: 1936303
+After MET filters: 1935588
+After PV requirement: 1935588
+After b-jet veto: 1855525
+After extra-electron veto: 1752853
+After extra-muon veto: 1485285
+mu19_matched >=1:     16249
+tau_trig_matched >=1: 3914
+valid pairs >=1:      1236
+Stage 1 selected events: 1236
+Sum of weights: 934.96
+  genuine tau_h: 883.72   other: 44.41
+[37/41] /data/bmc/E0984EEB-ED4B-B84C-BDB7-845E8A2AB85C.root done in 58.9s
+Total events: 1934295
+After MET filters: 1933603
+After PV requirement: 1933603
+After b-jet veto: 1853710
+After extra-electron veto: 1751457
+After extra-muon veto: 1484629
+mu19_matched >=1:     16363
+tau_trig_matched >=1: 3962
+valid pairs >=1:      1263
+Stage 1 selected events: 1263
+Sum of weights: 992.30
+  genuine tau_h: 932.19   other: 52.26
+[38/41] /data/bmc/E215B4B9-11EA-D84F-A6D7-9FE57515B2CE.root done in 59.3s
+Total events: 1253808
+After MET filters: 1253336
+After PV requirement: 1253336
+After b-jet veto: 1201818
+After extra-electron veto: 1135659
+After extra-muon veto: 962143
+mu19_matched >=1:     10610
+tau_trig_matched >=1: 2606
+valid pairs >=1:      881
+Stage 1 selected events: 881
+Sum of weights: 680.52
+  genuine tau_h: 637.84   other: 31.67
+[39/41] /data/bmc/E82ACE74-60DA-DC41-A2B0-EF750C4AB5E5.root done in 39.7s
+Total events: 1933869
+After MET filters: 1933202
+After PV requirement: 1933202
+After b-jet veto: 1853267
+After extra-electron veto: 1751096
+After extra-muon veto: 1483850
+mu19_matched >=1:     16268
+tau_trig_matched >=1: 3989
+valid pairs >=1:      1292
+Stage 1 selected events: 1292
+Sum of weights: 972.88
+  genuine tau_h: 922.22   other: 44.44
+[40/41] /data/bmc/E94099CB-E3C8-EB43-B182-4EA89C7C5411.root done in 58.3s
+Total events: 1932344
+After MET filters: 1931614
+After PV requirement: 1931614
+After b-jet veto: 1851674
+After extra-electron veto: 1749932
+After extra-muon veto: 1483521
+mu19_matched >=1:     16432
+tau_trig_matched >=1: 4056
+valid pairs >=1:      1281
+Stage 1 selected events: 1281
+Sum of weights: 937.12
+  genuine tau_h: 876.07   other: 45.82
+[41/41] /data/bmc/ED08B6D8-2823-D24D-B1BA-1141EA893E7B.root done in 58.4s
 
-All files processed in 3570.4s
+All files processed in 2246.1s
+Z->tautau (genuine tau_h) yield: 33708.1
+Z->ll / fakes yield:             1741.3
