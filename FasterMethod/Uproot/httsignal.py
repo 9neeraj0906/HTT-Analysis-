@@ -1,42 +1,55 @@
+# -*- coding: utf-8 -*-
+"""
+VBF H(125) -> tau tau, run through the SAME selection as data / DY / W+jets.
+Normalised to 10 x the Standard Model cross-section, for overlaying on the plot.
+
+Sample: VBF H(125) -> tautau, UL16 NanoAODv9, 7 files, 1,500,000 events
+        (in /data/smc; identified from GenPart / LHEPart content)
+"""
+
 import ROOT
 import time
-import math
-import sys, os
-from analysisfxn import Analysis_up
+import glob
+from analysisfxn import Analysis_up, get_total_gen_event_sumw
 
-# all the signal files are included no need to include anymore
+ROOT.gROOT.SetBatch(True)
 
-signalMCPath = [
-    "/data/smc/03F42243-AFD4-F348-92E9-6E6AC3B36FD6.root",
-    "/data/smc/43C9FA0D-05BF-314C-8128-9B77E519ABAB.root",
-    "/data/smc/650B8FFC-7702-D042-BC13-6299339E0618.root",
-    "/data/smc/8544982A-CEC6-6B4D-B7F8-9B5AF213B725.root",
-    "/data/smc/85C5EC80-3FBE-BD42-9413-37985082F475.root",
-    "/data/smc/89535AE7-0E8F-E442-867D-A67F300684A0.root",
-    "/data/smc/A69C2B66-ADEF-4442-A710-780DA9FF78A3.root"
-]
+higgsMCPath = sorted(glob.glob("/data/smc/*.root"))
 
+XSEC_VBF_H125 = 3.782      # pb, VBF H(125) at 13 TeV (LHC Higgs WG, YR4)
+BR_H_TAUTAU = 0.0627       # H -> tau tau branching ratio
+SCALE = 10.0               # overlay is drawn at 10 x the SM rate
+HIGGS_XSEC = XSEC_VBF_H125 * BR_H_TAUTAU * SCALE
 
-output_file = ROOT.TFile("hMtSignal_combined.root", "RECREATE")
-hMtSignalTotal = None
+LUMINOSITY = 8739.88       # pb^-1, same as data / DY / W+jets
 
+print "Higgs files found: %d (expected 7)" % len(higgsMCPath)
+print "sigma x BR x %.0f = %.4f pb" % (SCALE, HIGGS_XSEC)
+
+totalSumw = get_total_gen_event_sumw(higgsMCPath)
+print "Total genEventSumw: %.6g (expected about 5.79e6)" % totalSumw
+
+hH = None
 start = time.time()
-for i in range(len(signalMCPath)):
+
+for i, fp in enumerate(higgsMCPath):
     file_start = time.time()
-    hMtSignal = Analysis_up(signalMCPath[i], hist_name="htemp%d" % i, is_mc=True)
-    print "[%d/%d] %s done in %.1fs" % (
-        i + 1, len(signalMCPath), signalMCPath[i], time.time() - file_start)
+    h = Analysis_up(fp, hist_name="hH125_%d" % i, is_mc=True,
+                    xsec=HIGGS_XSEC, luminosity=LUMINOSITY, genEventSumw=totalSumw)
+    print "[%d/%d] %s done in %.1fs" % (i + 1, len(higgsMCPath), fp, time.time() - file_start)
 
-
-    if hMtSignalTotal is None:
-        hMtSignalTotal= hMtSignal.Clone("hMtSignalTotalmc")
+    if hH is None:
+        hH = h.Clone("hMvisH125x10")
+        hH.SetDirectory(0)
     else:
-        hMtSignalTotal.Add(hMtSignal)
+        hH.Add(h)
 
+nb = hH.GetNbinsX()
 print "\nAll files processed in %.1fs" % (time.time() - start)
+print "H(125)->tautau x10 yield: %.2f   (real SM yield: %.2f)" % (
+    hH.Integral(0, nb + 1), hH.Integral(0, nb + 1) / SCALE)
 
-output_file.cd()
-hMtSignalTotal.Write()
-
+output_file = ROOT.TFile("hMvisH125_combined.root", "RECREATE")
+hH.Write()
 output_file.Close()
-print("Run Completed")
+print "Saved: hMvisH125_combined.root"

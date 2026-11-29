@@ -1,0 +1,12 @@
+*.root
+*.npz
+*.pyc
+*.png
+*.pdf
+*.tar
+*.csv
+ntuples/
+POG/
+archive/
+processed_lumis.json
+*.log
